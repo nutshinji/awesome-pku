@@ -13,9 +13,9 @@ This repository starts with a portable `PKU Blackboard Media Grabber` skill and 
 
 ## Included Today
 
-- A sanitized PKU Blackboard media-grabber skill
-- Install docs plus Python dependency files under the skill's `install/` folder
-- Safer download scripts that verify the container format and remux non-standard outputs into real MP4 files
+- A standalone PKU Blackboard media-grabber repository
+- A local index that points to the standalone skill repo
+- A curated PKU GitHub ecosystem page with course, thesis, tool, and community links
 
 ## Suggested Future Additions
 
@@ -26,10 +26,10 @@ This repository starts with a portable `PKU Blackboard Media Grabber` skill and 
 
 ## Quick Start
 
-1. Open `skills/pku-blackboard-media-grabber/references/install.md`
-2. Create a Python virtual environment
-3. Install `skills/pku-blackboard-media-grabber/install/requirements.txt`
-4. Follow the scenario guide in `skills/pku-blackboard-media-grabber/scenario/blackboard-pku/README.md`
+1. Open `skills/README.md`
+2. Visit the standalone skill repo: `https://github.com/nutshinji/pku-blackboard-media-grabber`
+3. Follow the install guide in that repo
+4. Use `docs/guides/pku-github-ecosystem.md` as the PKU ecosystem index
 
 ## Notes
 
