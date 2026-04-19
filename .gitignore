@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+
+skills/pku-blackboard-media-grabber/scenario/blackboard-pku/last_media_index.json
+skills/pku-blackboard-media-grabber/scenario/blackboard-pku/last_media_index_report.md
+skills/pku-blackboard-media-grabber/scenario/blackboard-pku/download-report.json
+skills/pku-blackboard-media-grabber/scenario/blackboard-pku/downloads/
